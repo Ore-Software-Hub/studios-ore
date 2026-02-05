@@ -1,0 +1,5 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://studios.oresoftware.net/sitemap.xml
+Host: studios.oresoftware.net
